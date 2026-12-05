@@ -2,7 +2,7 @@
 - 👀 I’m interested in coding ang entrupenureship
 - 🌱 I’m currently learning at NIAT(Nxt wave)
 - 💞️ I’m looking to collaborate on bacics of html, css, python, c, (updated)
-- 📫 How to reach me mr_vivek07 and munnangivivek369@gmail.com
+- 📫 How to reach me mr_vivek07 and munnangivivek0@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I am an aspiring atrupenur
 
